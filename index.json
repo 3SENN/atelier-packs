@@ -3,6 +3,31 @@
   "name": "Atelier community",
   "packs": [
     {
+      "id": "atelier-example-reading-time",
+      "name": "Reading time (example)",
+      "description": "An example pack: a skill, a panel in the sidebar, a new tab card, a command, a page menu item and a tool that count how long a Wikipedia article takes to read. Remix it to make your own.",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/3SENN/atelier-packs/main/packs/atelier-example-reading-time-1.0.0.atelierpack",
+      "sha256": "094bfb2fef1193c1c57bebc874ec6f219c1689895e4bc419499d5007908c96ba",
+      "author": "Atelier",
+      "kind": "pack",
+      "size": 3946,
+      "category": "learning"
+    },
+    {
+      "id": "atelier-worlds",
+      "name": "Worlds",
+      "description": "Walk around worlds with your companions, step into places, and build worlds of your own to share.",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/3SENN/atelier-packs/main/packs/atelier-worlds-1.0.0.atelierapp",
+      "sha256": "1dfd0edf319942196e219db744b60a8805b8ea30ad6881e5822b0bbd7c41e04b",
+      "author": "Atelier",
+      "kind": "app",
+      "size": 24206,
+      "category": "worlds",
+      "color": "#2f86a6"
+    },
+    {
       "id": "calm-wikipedia",
       "name": "Calm Wikipedia",
       "description": "Easier reading on Wikipedia: a narrower text column, more space between lines and no fundraising banners.",
@@ -29,6 +54,32 @@
       "color": "#e0703a"
     },
     {
+      "id": "data-tools",
+      "name": "Data tools",
+      "description": "Open CSV, TSV and JSON files as a table you can sort and filter, see what each column holds, and convert between formats. Everything stays on your computer.",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/3SENN/atelier-packs/main/packs/data-tools-1.0.0.atelierapp",
+      "sha256": "1668fa04d28254b1041bb36e21573ad93ac4994fff590d3603bd979a0f35c012",
+      "author": "Atelier",
+      "kind": "app",
+      "size": 65007,
+      "category": "tools",
+      "color": "#4a6fd1"
+    },
+    {
+      "id": "image-tools",
+      "name": "Image tools",
+      "description": "Convert, shrink, turn and flip images, one or many at once. Everything happens on this computer: nothing is uploaded.",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/3SENN/atelier-packs/main/packs/image-tools-1.0.0.atelierapp",
+      "sha256": "fcb1ada23a1c9a6db06ff3b9171d9f0c4b198b0fd90a63d52865b536da8de3f6",
+      "author": "Atelier",
+      "kind": "app",
+      "size": 38219,
+      "category": "tools",
+      "color": "#3f8f7a"
+    },
+    {
       "id": "nordic-accents",
       "name": "Nordic accents",
       "description": "Four calm accent colours for Atelier: Fjord, Lingonberry, Moss and Aurora. Pick one in Settings › Appearance.",
@@ -40,6 +91,32 @@
       "size": 897,
       "category": "creative",
       "color": "#2f7f86"
+    },
+    {
+      "id": "pdf-tools",
+      "name": "PDF tools",
+      "description": "Merge, split, reorder and turn PDF pages, take pages out, make a PDF from pictures and save pages as pictures. Everything happens on this computer: nothing is uploaded.",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/3SENN/atelier-packs/main/packs/pdf-tools-1.0.0.atelierapp",
+      "sha256": "1d4118a3f1f7e18bcd568acdabfff65036941db56ab55787e269ae2e47173230",
+      "author": "Atelier",
+      "kind": "app",
+      "size": 55146,
+      "category": "tools",
+      "color": "#c0583e"
+    },
+    {
+      "id": "seo",
+      "name": "SEO",
+      "description": "Keyword research, rank tracking, site audits, backlinks, local SEO, Search Console and Analytics, and how AI answers mention you, on your own DataForSEO account. Everything is kept on this computer, and your companion can do the research for you.",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/3SENN/atelier-packs/main/packs/seo-1.0.0.atelierapp",
+      "sha256": "9a69d1cc223679dce3acf23a670b88116f04fcbc1cb40f1b29431e94cc094a37",
+      "author": "Atelier",
+      "kind": "app",
+      "size": 543106,
+      "category": "productivity",
+      "color": "#7a5bd0"
     },
     {
       "id": "writing-helpers",
