@@ -34,6 +34,23 @@ open before it was added.
 | [Calm Wikipedia](sources/calm-wikipedia) | Easier reading on Wikipedia | Changes how Wikipedia looks (CSS only) |
 | [Countdowns](sources/countdowns) | A sidebar panel and a new tab card for the days that matter | Keeps its dates in its own storage; reads no pages, sends nothing |
 
+### Atelier's own packs
+
+Atelier comes with its built-in skills only. Its own packs are here, in the
+index, and install, update and get reviewed like every other pack. They are
+made in [3SENN/atelier](https://github.com/3SENN/atelier) (SEO in
+[3SENN/atelier-seo](https://github.com/3SENN/atelier-seo)) and signed by
+Atelier's packs key `04890b4b62074094`.
+
+| Pack | What it adds |
+|---|---|
+| [Image tools](sources/image-tools) | Convert, shrink, turn and flip pictures, on this computer |
+| [Data tools](sources/data-tools) | CSV, TSV and JSON files as a table to sort, filter and convert |
+| [PDF tools](sources/pdf-tools) | Merge, split, reorder and turn PDF pages, on this computer |
+| [SEO](sources/seo) | Keyword research, rank tracking, site audits and more, on your own DataForSEO account |
+| [Worlds](sources/atelier-worlds) | Worlds to walk around with your companions, and an editor to build your own |
+| [Reading time (example)](sources/atelier-example-reading-time) | A small pack to read and remix when you make your own |
+
 ## Installing is always your decision
 
 Every install shows you what a pack can do, in plain words, and all of its
@@ -47,6 +64,11 @@ add it again with this address:
 ```
 https://raw.githubusercontent.com/3SENN/atelier-packs/main/index.json
 ```
+
+To point someone at a pack, link to
+`https://atelierbrowser.eu/add/?pack=<id>`, with the pack's id from
+`index.json`. It works for any pack in this index: in Atelier it opens the
+pack's review.
 
 ## Share what you made
 
@@ -157,15 +179,18 @@ A pin is added once and never changes or goes away, not even after the pack is
 withdrawn, so no one can take over an id. Lost your key? Publish under a new
 id.
 
-The starter packs are signed by the index's maintainer key `2fe8126572ba8315`.
-Every other pack is signed by its author's own key.
+The starter packs are signed by the index's maintainer key `825637e904b31d3a`,
+and Atelier's own packs by Atelier's packs key `04890b4b62074094`. Every other
+pack is signed by its author's own key.
 
 ## Licence
 
-The scripts and the starter packs are [MIT](LICENSE). A pack you add is shared
-under MIT too, unless it holds its own `LICENSE` file that says otherwise.
-Opening a pull request confirms that everything in it is yours to share that
-way: your own work, or assets licensed for it with their credits.
+The scripts and the starter packs are [MIT](LICENSE). Atelier's own packs are
+under the [MPL-2.0](https://mozilla.org/MPL/2.0/), like the repositories they
+are made in. A pack you add is shared under MIT too, unless it holds its own
+`LICENSE` file that says otherwise. Opening a pull request confirms that
+everything in it is yours to share that way: your own work, or assets licensed
+for it with their credits.
 
 ---
 
